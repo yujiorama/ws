@@ -7,7 +7,7 @@ require (
 	github.com/chzyer/readline v0.0.0-20160901120112-4ffff9f41c77
 	github.com/chzyer/test v0.0.0-20180213035817-a1ea475d72b1 // indirect
 	github.com/fatih/color v1.0.0
-	github.com/gorilla/websocket v0.0.0-20160802133203-a69d25be2fe2
+	github.com/gorilla/websocket v1.5.3
 	github.com/inconshreveable/mousetrap v1.0.0 // indirect
 	github.com/mattn/go-colorable v0.0.6 // indirect
 	github.com/mattn/go-isatty v0.0.0-20160806122752-66b8e73f3f5c // indirect
